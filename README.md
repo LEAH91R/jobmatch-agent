@@ -7,11 +7,6 @@ which jobs fit best, what skills are missing, and how to adapt the resume.
 
 ![Results screen](docs/screenshots/results.png)
 
-<details><summary>How the agent worked</summary>
-
-![Agent steps](docs/screenshots/agent-steps.png)
-
-</details>
 
 ## Features
 - **Semantic job search (RAG):** job descriptions are embedded with Gemini and stored in ChromaDB.
