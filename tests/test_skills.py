@@ -31,3 +31,7 @@ def test_parse_job():
     assert job.title == "Dev"
     assert job.skills == ["python", "sql"]
     assert job.description == "Some text"
+    
+
+def test_extract_handles_plurals():
+    assert "rest api" in extract_skills("Built REST APIs and unit tests")

@@ -37,7 +37,7 @@ SKILL_ALIASES: dict[str, list[str]] = {
 
 def _pattern(term: str) -> re.Pattern:
     # word boundaries that also work for terms like "c#" and "node.js"
-    return re.compile(r"(?<![\w#])" + re.escape(term) + r"(?![\w#])", re.IGNORECASE)
+            return re.compile(r"(?<![\w#])" + re.escape(term) + r"s?(?![\w#])", re.IGNORECASE)
 
 
 _PATTERNS = {
